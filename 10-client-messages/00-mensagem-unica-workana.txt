@@ -1,0 +1,90 @@
+Olá Leandro, bom dia!
+
+Obrigado pela confiança e pela aprovação da proposta. O pagamento já foi confirmado no escrow, então podemos iniciar imediatamente assim que alinharmos alguns pontos.
+
+Para começar sem atraso, preciso de duas coisas em paralelo: algumas respostas rápidas sobre o seu processo e a liberação de acessos técnicos pelo seu time de TI.
+
+
+PARTE 1 — PERGUNTAS SOBRE O FLUXO DE PRODUÇÃO
+
+1. Quais são as etapas exatas da produção, na ordem? (Exemplo: Corte, Usinagem, Montagem, Acabamento, Inspeção, Expedição.)
+
+2. Quantas pessoas trabalham em cada etapa? Cada uma possui e-mail corporativo?
+
+3. Quantos pedidos ativos em média vocês têm simultaneamente?
+
+4. Vocês já utilizam Microsoft 365 (Teams, Outlook, SharePoint)? Qual é o plano atual?
+
+5. Os operadores no chão de fábrica têm tablet ou celular disponível? O Wi-Fi cobre toda a fábrica?
+
+6. Já existe algum controle de estoque hoje (planilha, sistema)? Se possível, me envie um exemplo.
+
+7. Como os pedidos chegam? (E-mail, planilha, sistema.) Se possível, envie 1 ou 2 pedidos reais de exemplo (pode anonimizar os dados sensíveis).
+
+8. Existe estrutura de BOM (lista de materiais por produto) definida?
+
+
+PARTE 2 — SOLICITAÇÃO DE ACESSOS (ENCAMINHAR AO TIME DE TI)
+
+Abaixo está o texto pronto para você encaminhar diretamente ao administrador do Microsoft 365 da empresa. Eles saberão exatamente o que fazer. Todo o setup leva cerca de 30 a 60 minutos.
+
+---------- INÍCIO DA MENSAGEM PARA O TI ----------
+
+Prezados,
+
+Para iniciar o desenvolvimento do sistema de digitalização da produção com Microsoft Power Platform, solicito os seguintes acessos e configurações no tenant Microsoft 365 da empresa.
+
+1. Convite como Guest User (Azure AD B2B)
+   - E-mail a ser convidado: rcruzz90@outlook.com
+   - Nome: Gabriel Abaya
+   - Tipo: Guest User (B2B Collaboration)
+
+2. Licenças a serem atribuídas ao meu usuário
+   - Power Apps Premium (Per User Plan) x1 — para desenvolvimento de Canvas Apps e uso de conectores premium
+   - Power BI Pro x1 — para publicação de relatórios no workspace
+   - Microsoft 365 com SharePoint e Teams x1 — para acesso às ferramentas integradas
+
+3. Ambiente Power Platform dedicado
+   - Nome sugerido: Producao-DEV
+   - Região: Brazil (São Paulo)
+   - Tipo: Production
+   - Minha função: Environment Admin e System Customizer
+   Importante: não utilizaremos o Default Environment. Um ambiente dedicado é essencial para isolamento, versionamento e futuro deploy em produção. Posteriormente (semana 4) solicitarei a criação de um segundo ambiente chamado Producao-PROD para o deployment final.
+
+4. Site SharePoint dedicado
+   - Nome: Producao-Sistema
+   - Tipo: Team Site
+   - Minha permissão: Site Owner
+   - Finalidade: armazenamento dos dados do sistema via SharePoint Lists
+
+5. Microsoft Teams
+   - Criar um canal dedicado, sugestão: #producao-alertas
+   - Meu acesso: membro do canal
+   - Finalidade: receber notificações automáticas de novos pedidos, atrasos e gargalos via Power Automate
+
+6. Verificação de DLP Policies (Data Loss Prevention)
+   Por favor, confirmar que os seguintes conectores estão classificados como Business (não bloqueados) no ambiente Producao-DEV:
+   - SharePoint
+   - Microsoft Teams
+   - Office 365 Outlook
+   - Office 365 Users
+   - Approvals
+   - Notifications
+
+7. Contato técnico
+   Gostaria de ter um contato direto do time de TI para resolução rápida de eventuais bloqueios de permissão durante o desenvolvimento.
+
+Qualquer dúvida estou à disposição. O projeto já está com pagamento aprovado e aguardando apenas este setup para iniciar.
+
+Atenciosamente,
+Gabriel Abaya
+
+---------- FIM DA MENSAGEM PARA O TI ----------
+
+
+Assim que eu tiver as respostas das perguntas acima e o acesso liberado pelo seu time de TI, começo o desenvolvimento no mesmo dia. A Fase 1 (modelo de dados e app do operador) já estará em andamento na primeira semana, conforme o plano da proposta.
+
+Qualquer dúvida, estou à disposição.
+
+Abraço,
+Gabriel
